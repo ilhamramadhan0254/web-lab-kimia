@@ -1,0 +1,24 @@
+{
+  "name": "web-lab-kimia",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ilhamramadhan0254/web-lab-kimia.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ilhamramadhan0254/web-lab-kimia/issues"
+  },
+  "homepage": "https://github.com/ilhamramadhan0254/web-lab-kimia#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

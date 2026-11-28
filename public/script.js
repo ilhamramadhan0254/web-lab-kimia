@@ -11,7 +11,15 @@ let dataSampel = JSON.parse(localStorage.getItem("dataSampel")) || [];
 let sampelDiedit = null; // null = sedang tidak mengedit apa-apa
 
 function simpanData() {
-    localStorage.setItem("dataSampel", JSON.stringify(dataSampel));
+    fetch("/api/sampel", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(dataSampel)
+    }).then(function (respon) {
+        if (!respon.ok) {
+            alert("Gagal menyimpan ke server! Cek apakah kode sampel ada yang dobel.");
+        }
+    });
 }
 
 // ===== 3. FORMAT TANGGAL: 2022-01-14 → 14/01/2022 =====
@@ -251,4 +259,9 @@ document.getElementById("tombol-pulihkan").addEventListener("click", function ()
 });
 inputFile.addEventListener("change", pulihkanData);
 // ===== 11. JALANKAN SAAT HALAMAN DIBUKA =====
-tampilkanTabel();
+fetch("/api/sampel")
+    .then(function (respon) { return respon.json(); })
+    .then(function (data) {
+        dataSampel = data;
+        tampilkanTabel();
+    });
