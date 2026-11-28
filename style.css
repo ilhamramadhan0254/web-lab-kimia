@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+}/* Seluruh halaman */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #1f2937;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Judul utama */
+h1 {
+    background-color: #0b3d91;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 4px;
+}
+
+h2 {
+    color: #0b3d91;
+    border-bottom: 2px solid #0b3d91;
+    padding-bottom: 4px;
+}
+
+/* Form: label di kiri, isian di kanan */
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 12px;
+    align-items: center;
+}
+
+input, select {
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #9ca3af;
+    border-radius: 6px;
+}
+
+button {
+    grid-column: 2;
+    background-color: #e0115f;
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b00d4b;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #0b3d91;
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    text-align: left;
+}
+/* Kotak pencarian */
+#cari {
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+/* Ringkasan jumlah sampel */
+#ringkasan {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.kartu {
+    background-color: white;
+    padding: 10px 16px;
+    border-radius: 8px;
+    border-left: 4px solid #0b3d91;
+}
+
+.kartu strong {
+    display: block;
+    font-size: 22px;
+    color: #0b3d91;
+}
+
+/* Tombol hapus di tabel */
+.tombol-hapus {
+    background-color: white;
+    color: #e0115f;
+    border: 1px solid #e0115f;
+    padding: 4px 10px;
+    font-size: 14px;
+}
+
+.tombol-hapus:hover {
+    background-color: #e0115f;
+    color: white;
+}
+/* Baris tombol di atas tabel */
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.toolbar button {
+    background-color: #0b3d91;
+}
+
+.toolbar button:hover {
+    background-color: #082d6b;
+}
+/* Tombol edit di tabel */
+.tombol-edit {
+    background-color: white;
+    color: #0b3d91;
+    border: 1px solid #0b3d91;
+    padding: 4px 10px;
+    font-size: 14px;
+    margin-right: 6px;
+}
+
+.tombol-edit:hover {
+    background-color: #0b3d91;
+    color: white;
+}
+
+/* Tombol batal edit */
+#tombol-batal {
+    background-color: #6b7280;
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Kimia Analis Divisi PDU</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Divisi PDU</h1>
+    <p>Sistem Pencatatan Sampel Laboratorium</p>
+
+    <!-- ========== BAGIAN 1: FORM INPUT ========== -->
+    <h2>Input Sampel Baru</h2>
+    <form id="form-sampel">
+        <label for="kode">Kode Sampel</label>
+        <input type="text" id="kode" placeholder="contoh: SPL-001" required>
+
+        <label for="tanggal">Tanggal</label>
+        <input type="date" id="tanggal" required>
+
+        <label for="jenis">Jenis Analisis</label>
+        <select id="jenis">
+            <option>pH</option>
+            <option>Kadar Air</option>
+            <option>Viskositas</option>
+            <option>Densitas</option>
+        </select>
+
+        <label for="hasil">Hasil</label>
+        <input type="number" id="hasil" step="0.01" placeholder="contoh: 7.25" required>
+
+        <label for="analis">Nama Analis</label>
+        <input type="text" id="analis" required>
+
+                <button type="submit" id="tombol-simpan">Simpan</button>
+        <button type="button" id="tombol-batal" hidden>Batal Edit</button>
+    </form>
+
+    <!-- ========== BAGIAN 2: DAFTAR SAMPEL ========== -->
+    <h2>Daftar Sampel</h2>
+    <div id="ringkasan"></div>
+    <input type="text" id="cari" placeholder="Cari kode, jenis analisis, atau nama analis...">
+        <div class="toolbar">
+        <button type="button" id="tombol-export">⬇ Export ke Excel (CSV)</button>
+        <button type="button" id="tombol-backup">💾 Backup Data</button>
+        <button type="button" id="tombol-pulihkan">📂 Pulihkan Data</button>
+        <input type="file" id="file-backup" accept=".json" hidden>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Kode</th>
+                <th>Tanggal</th>
+                <th>Jenis Analisis</th>
+                <th>Hasil</th>
+                <th>Analis</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody id="tabel-sampel">
+        </tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
